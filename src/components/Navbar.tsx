@@ -3,7 +3,8 @@ import { Link, useLocation } from "react-router-dom";
 import { Menu, X, Phone, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
-import logo from "@/assets/logo.png";
+import logoLight from "@/assets/pvrhr logo.png";
+import logoDark from "@/assets/pvrhr dark.png";
 import { ThemeToggle } from "./ThemeToggle";
 
 const navLinks = [
@@ -37,10 +38,17 @@ const Navbar = () => {
       <div className="container mx-auto px-6">
         <div className="flex items-center justify-between h-14">
           <Link to="/" className="flex items-center gap-2 group">
-            <motion.img 
+            <motion.img
               whileHover={{ scale: 1.05 }}
-              src={logo} alt="PVRHR Solutions" 
-              className="h-8 md:h-10 w-auto transition-all duration-500 group-hover:brightness-125" 
+              src={logoLight}
+              alt="PVRHR Solutions"
+              className="h-8 md:h-10 w-auto transition-all duration-500 group-hover:brightness-125 dark:hidden"
+            />
+            <motion.img
+              whileHover={{ scale: 1.05 }}
+              src={logoDark}
+              alt="PVRHR Solutions"
+              className="hidden h-8 md:h-10 w-auto transition-all duration-500 group-hover:brightness-125 dark:block"
             />
           </Link>
 
