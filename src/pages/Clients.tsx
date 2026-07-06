@@ -2,17 +2,25 @@ import { motion } from "framer-motion";
 import { Building2 } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 import clientsBg from "@/assets/clients-hero-bg.jpg";
+import avaryLogo from "@/assets/avary logo.png";
+import nifcoLogo from "@/assets/nifco logo.jpeg";
+import ricoLogo from "@/assets/RICO logo.png";
+import steelLogo from "@/assets/steel company logo.jpeg";
+import chennaiSilksLogo from "@/assets/the chennai silks logo.jpeg";
+import ghIndiaLogo from "@/assets/GH India logo .jpeg";
+import imchLogo from "@/assets/IMCH logo.jpeg";
+import dicoLogo from "@/assets/DICO logo - Copy.jpeg";
 
 const clients = [
-  { name: "Avary Tech India Pvt Ltd", industry: "Electronics Manufacturing", services: "Manpower Supply, Recruitment" },
-  { name: "Steel Strips Wheels Pvt Ltd", industry: "Automobile Manufacturing", services: "Industrial Staffing, HR Compliance" },
-  { name: "Nifco South India Manufacturing Pvt Ltd", industry: "Car AC Parts Manufacturing", services: "Manpower Supply, Payroll" },
-  { name: "Jangone Foam Products India Pvt Ltd", industry: "Foam Manufacturing", services: "Recruitment, HR Administration" },
-  { name: "Duckwoo Auto Parts India Pvt Ltd", industry: "Automobile Parts", services: "Manpower Supply, Compliance" },
-  { name: "GH India Auto Parts India Pvt Ltd", industry: "Metal Components", services: "Industrial Staffing, Recruitment" },
-  { name: "RICO Auto Industries Limited", industry: "Metal Components", services: "Industrial Staffing, Recruitment" },
-  { name: "Indira Medical College And Hospitals", industry: "Metal Components", services: "Industrial Staffing, Recruitment" },
-  { name: "The Chennai Silks", industry: "Metal Components", services: "Industrial Staffing, Recruitment" },
+  { name: "Avary Tech India Pvt Ltd", industry: "Electronics Manufacturing", services: "Manpower Supply, Recruitment", logo: avaryLogo },
+  { name: "Steel Strips Wheels Pvt Ltd", industry: "Automobile Manufacturing", services: "Industrial Staffing, HR Compliance", logo: steelLogo },
+  { name: "Nifco South India Manufacturing Pvt Ltd", industry: "Car AC Parts Manufacturing", services: "Manpower Supply, Payroll", logo: nifcoLogo },
+  { name: "Jangone Foam Products India Pvt Ltd", industry: "Foam Manufacturing", services: "Recruitment, HR Administration", logo: null },
+  { name: "Duckwoo Auto Parts India Pvt Ltd", industry: "Automobile Parts", services: "Manpower Supply, Compliance", logo: dicoLogo },
+  { name: "GH India Auto Parts India Pvt Ltd", industry: "Metal Components", services: "Industrial Staffing, Recruitment", logo: ghIndiaLogo },
+  { name: "RICO Auto Industries Limited", industry: "Metal Components", services: "Industrial Staffing, Recruitment", logo: ricoLogo },
+  { name: "Indira Medical College And Hospitals", industry: "Healthcare", services: "Manpower Supply, Recruitment", logo: imchLogo },
+  { name: "The Chennai Silks", industry: "Retail Textile", services: "Manpower Supply, HR Support", logo: chennaiSilksLogo },
 ];
 
 const fadeInUp = {
@@ -73,8 +81,12 @@ const Clients = () => {
                 transition={{ duration: 0.6, delay: i * 0.1 }}
                 className="group relative p-10 rounded-[2.5rem] bg-card/60 border border-border/10 overflow-hidden hover:bg-card/80 transition-all duration-700 hover:-translate-y-2 text-center shadow-sm"
               >
-                <div className="w-20 h-20 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-8 text-primary shadow-2xl group-hover:scale-110 transition-transform">
-                  <Building2 className="w-10 h-10" />
+                <div className="w-28 h-28 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-8 shadow-2xl group-hover:scale-110 transition-transform overflow-hidden">
+                  {client.logo ? (
+                    <img src={client.logo} alt={`${client.name} logo`} className="max-h-20 max-w-full object-contain" />
+                  ) : (
+                    <Building2 className="w-10 h-10 text-primary" />
+                  )}
                 </div>
                 <h3 className="text-2xl font-heading font-bold text-foreground dark:text-white mb-3 group-hover:text-accent transition-colors">{client.name}</h3>
                 <p className="text-sm text-accent/80 font-black uppercase tracking-widest mb-4 italic">{client.industry}</p>
