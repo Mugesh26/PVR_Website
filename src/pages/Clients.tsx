@@ -10,6 +10,9 @@ const clients = [
   { name: "Jangone Foam Products India Pvt Ltd", industry: "Foam Manufacturing", services: "Recruitment, HR Administration" },
   { name: "Duckwoo Auto Parts India Pvt Ltd", industry: "Automobile Parts", services: "Manpower Supply, Compliance" },
   { name: "GH India Auto Parts India Pvt Ltd", industry: "Metal Components", services: "Industrial Staffing, Recruitment" },
+  { name: "RICO Auto Industries Limited", industry: "Metal Components", services: "Industrial Staffing, Recruitment" },
+  { name: "Indira Medical College And Hospitals", industry: "Metal Components", services: "Industrial Staffing, Recruitment" },
+  { name: "The Chennai Silks", industry: "Metal Components", services: "Industrial Staffing, Recruitment" },
 ];
 
 const fadeInUp = {
