@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { Menu, X, Phone, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
-import logoLight from "@/assets/pvrhr logo.png";
+import logoLight from "@/assets/pvr_dark_main_logo.png";
 import logoDark from "@/assets/pvr_logo.png";
 import { ThemeToggle } from "./ThemeToggle";
 
