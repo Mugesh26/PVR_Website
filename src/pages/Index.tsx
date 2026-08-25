@@ -155,7 +155,7 @@ const Index = () => {
                   className="text-5xl lg:text-7xl xl:text-8xl font-heading font-black mb-6 leading-[1] tracking-tight text-foreground dark:text-white"
                 >
                   Empowering <br />
-                  <span className="bg-gradient-to-r from-primary via-primary-light to-accent bg-clip-text text-transparent italic">Global Talents</span>
+                  <span className="inline-block bg-gradient-to-r from-primary via-primary-light to-accent bg-clip-text text-transparent italic pr-3 pb-1">Global Talents</span>
                 </motion.h1>
                 
                 <motion.p 

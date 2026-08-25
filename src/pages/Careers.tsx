@@ -13,6 +13,7 @@ const openings = [
   { title: "Production Worker", location: "Thiruvallur", type: "Full Time" },
   { title: "Quality Inspector", location: "Thiruvallur", type: "Full Time" },
   { title: "Warehouse Staff", location: "Thiruvallur", type: "Full Time" },
+  { title: "Housekeeping Services", location: "Thiruvallur", type: "Full Time" },
 ];
 
 const Careers = () => {
@@ -50,7 +51,7 @@ const Careers = () => {
           >
             <h1 className="text-5xl md:text-7xl font-heading font-extrabold mb-6 leading-[1.1] tracking-tight text-foreground dark:text-white text-balance">
               Industrial <br />
-              <span className="bg-gradient-to-r from-accent via-accent/80 to-primary bg-clip-text text-transparent italic drop-shadow-sm">Career Vanguard</span>
+              <span className="inline-block bg-gradient-to-r from-accent via-accent/80 to-primary bg-clip-text text-transparent italic drop-shadow-sm pr-3 pb-1">Career Vanguard</span>
             </h1>
             <p className="text-xl md:text-2xl text-foreground/60 max-w-3xl mx-auto font-light leading-relaxed text-balance">
               Join the ranks of the elite workforce driving Tamil Nadu's industrial dominance.
@@ -130,9 +131,9 @@ const Careers = () => {
                   >
                     <motion.div 
                       whileHover={{ scale: 1.1, rotate: 5 }}
-                      className="w-14 h-14 rounded-2xl bg-card/70 border border-border/10 flex items-center justify-center shrink-0 group-hover:bg-accent group-hover:text-accent-foreground transition-all duration-500 shadow-premium"
+                      className="w-14 h-14 rounded-2xl bg-card/70 border border-border/10 flex items-center justify-center shrink-0 group-hover:bg-accent group-hover:text-accent-foreground transition-all duration-500 shadow-premium mb-6"
                     >
-                      {/* Icon or other content for magnetic effect can go here */}
+                      <Briefcase className="w-6 h-6 text-primary group-hover:text-accent-foreground transition-colors" />
                     </motion.div>
                     <div className="flex items-start justify-between">
                       <div>
