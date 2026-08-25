@@ -1,13 +1,13 @@
 import { motion } from "framer-motion";
-import { MessageSquare, ListFilter, UserCheck, Award } from "lucide-react";
+import { Search, ListFilter, UserCheck, Briefcase } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 import processBg from "@/assets/process-hero-bg.jpg";
 
 const steps = [
-  { icon: MessageSquare, number: "01", title: "Pre-Placement Talk", desc: "Understanding client requirements and job specifications through detailed discussions." },
-  { icon: ListFilter, number: "02", title: "Shortlisting Candidates", desc: "Screening and shortlisting candidates based on qualifications, experience, and skills." },
-  { icon: UserCheck, number: "03", title: "Formal Interview", desc: "Conducting structured interviews to assess candidate suitability and cultural fit." },
-  { icon: Award, number: "04", title: "Appointment & Placement", desc: "Final selection, documentation, and seamless onboarding at the client's workplace." },
+  { icon: Search, number: "01", title: "Candidate Sourcing", desc: "Finding and reaching suitable candidates through proactive sourcing and cold calling." },
+  { icon: ListFilter, number: "02", title: "Screening & Mobilization", desc: "Screening candidates and bringing qualified, interested applicants into the selection process." },
+  { icon: UserCheck, number: "03", title: "Interview & Selection", desc: "Assessing candidates through interviews, skill checks, and client evaluation to identify the right fit." },
+  { icon: Briefcase, number: "04", title: "Placement & Onboarding", desc: "Handling documentation, joining formalities, and ensuring a smooth transition into the client's workforce." },
 ];
 
 const fadeInUp = {
