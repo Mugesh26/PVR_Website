@@ -36,19 +36,19 @@ const Navbar = () => {
         : "bg-white/40 dark:bg-black/30 backdrop-blur-xl py-4"
     }`}>
       <div className="container mx-auto px-6">
-        <div className="flex items-center justify-between h-14">
-          <Link to="/" className="flex items-center gap-2 group">
+        <div className="flex items-center justify-between min-h-[4rem] md:min-h-[4.5rem]">
+          <Link to="/" className="flex items-center gap-2 group py-1">
             <motion.img
               whileHover={{ scale: 1.05 }}
               src={logoLight}
               alt="PVRHR Solutions"
-              className="h-8 md:h-10 w-auto transition-all duration-500 group-hover:brightness-125 dark:hidden"
+              className="h-12 md:h-16 w-auto object-contain transition-all duration-500 group-hover:brightness-125 dark:hidden"
             />
             <motion.img
               whileHover={{ scale: 1.05 }}
               src={logoDark}
               alt="PVRHR Solutions"
-              className="hidden h-8 md:h-10 w-auto transition-all duration-500 group-hover:brightness-125 dark:block"
+              className="hidden h-12 md:h-16 w-auto object-contain transition-all duration-500 group-hover:brightness-125 dark:block"
             />
           </Link>
 

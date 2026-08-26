@@ -81,11 +81,11 @@ const Clients = () => {
                 transition={{ duration: 0.6, delay: i * 0.1 }}
                 className="group relative p-10 rounded-[2.5rem] bg-card/60 border border-border/10 overflow-hidden hover:bg-card/80 transition-all duration-700 hover:-translate-y-2 text-center shadow-sm"
               >
-                <div className="w-28 h-28 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-8 shadow-2xl group-hover:scale-110 transition-transform overflow-hidden">
+                <div className="w-32 h-32 rounded-3xl bg-white dark:bg-white/10 p-3 flex items-center justify-center mx-auto mb-8 shadow-2xl group-hover:scale-110 transition-transform overflow-hidden border border-border/10">
                   {client.logo ? (
-                    <img src={client.logo} alt={`${client.name} logo`} className="max-h-20 max-w-full object-contain" />
+                    <img src={client.logo} alt={`${client.name} logo`} className="w-full h-full object-contain p-1" />
                   ) : (
-                    <Building2 className="w-10 h-10 text-primary" />
+                    <Building2 className="w-12 h-12 text-primary" />
                   )}
                 </div>
                 <h3 className="text-2xl font-heading font-bold text-foreground dark:text-white mb-3 group-hover:text-accent transition-colors">{client.name}</h3>

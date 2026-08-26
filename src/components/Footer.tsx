@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, ArrowUpRight } from "lucide-react";
+import logoLight from "@/assets/pvr_dark_main_logo.png";
+import logoDark from "@/assets/pvr_logo.png";
 
 const Footer = () => {
   return (
@@ -15,9 +17,16 @@ const Footer = () => {
           {/* Brand Identity */}
           <div className="lg:col-span-4 space-y-8">
             <Link to="/" className="inline-block group">
-              <h3 className="text-4xl font-heading font-black text-foreground dark:text-white tracking-tighter transition-transform group-hover:scale-105">
-                PVRHR<span className="text-primary italic">.</span>
-              </h3>
+              <img
+                src={logoLight}
+                alt="PVRHR Solutions"
+                className="h-12 md:h-16 w-auto object-contain dark:hidden"
+              />
+              <img
+                src={logoDark}
+                alt="PVRHR Solutions"
+                className="hidden h-12 md:h-16 w-auto object-contain dark:block"
+              />
             </Link>
             <p className="text-foreground/60 text-lg leading-relaxed font-medium max-w-sm">
               Architecting the future of industrial talent with precision, innovation, and strategic excellence.
